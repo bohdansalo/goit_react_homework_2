@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/goit_react_homework_2/static/css/main.e6c13ad2.css",
+    "main.js": "/goit_react_homework_2/static/js/main.59627bcc.js",
+    "static/js/453.bdf61b33.chunk.js": "/goit_react_homework_2/static/js/453.bdf61b33.chunk.js",
+    "index.html": "/goit_react_homework_2/index.html",
+    "main.e6c13ad2.css.map": "/goit_react_homework_2/static/css/main.e6c13ad2.css.map",
+    "main.59627bcc.js.map": "/goit_react_homework_2/static/js/main.59627bcc.js.map",
+    "453.bdf61b33.chunk.js.map": "/goit_react_homework_2/static/js/453.bdf61b33.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.59627bcc.js"
+  ]
+}
